@@ -13,5 +13,5 @@ I'm a **B.Sc. in Artificial Intelligence and Data Science** student at **Green U
 - **Interests:** Artificial Intelligence, Data Science, Research, Parliamentary Debate
 
 ### 📫 Connect With Me
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Email:** [Add your Gmail here]
+- **LinkedIn:** https://www.linkedin.com/in/muhammad-bin-ashraf-98a042454/
+- **Email:** muhammadbinashraf07@gmail.com
