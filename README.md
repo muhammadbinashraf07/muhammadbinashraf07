@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Bin Ashraf 👋
 
-<!--
-**muhammadbinashraf07/muhammadbinashraf07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **B.Sc. in Artificial Intelligence and Data Science** student at **Green University of Bangladesh**, focused on Python, data analysis, and turning structured research into practical insights.
 
-Here are some ideas to get you started:
+### 🔭 What I'm Working On
+- Building foundational projects in **Python**, **data structures**, and **machine learning**
+- Preparing technical lab reports and mathematical visualizations in **LaTeX (Overleaf)**
+- Leading student outreach & campus initiatives (**Deli ACI Campus Lead**, **IESC Campus Ambassador**)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies
+- **Languages:** Python, C (if applicable), LaTeX
+- **IDEs & Tools:** PyCharm, Overleaf, Git & GitHub, AutoCAD (2D), Microsoft Office
+- **Interests:** Artificial Intelligence, Data Science, Research, Parliamentary Debate
+
+### 📫 Connect With Me
+- **LinkedIn:** [Add your LinkedIn URL here]
+- **Email:** [Add your Gmail here]
